@@ -1,5 +1,6 @@
 # first-app
 Small gaming app
+name is new
 <!DOCTYPE html>
 
 <html class="dark" lang="en"><head>
